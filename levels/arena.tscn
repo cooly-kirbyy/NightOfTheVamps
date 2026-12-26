@@ -5,4 +5,4 @@
 [node name="Arena" type="Node2D" unique_id=1228927841]
 
 [node name="Player" parent="." unique_id=687835942 instance=ExtResource("1_svdcn")]
-position = Vector2(1, 1)
+position = Vector2(597, 342)

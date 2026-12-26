@@ -3,10 +3,10 @@
 [ext_resource type="Script" uid="uid://c07eh7gadr1uc" path="res://scripts/player.gd" id="1_3ktyq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hpqk7"]
-size = Vector2(33.5, 51.5)
+size = Vector2(33.5, 35.25)
 
 [node name="Player" type="CharacterBody2D" unique_id=687835942]
-scale = Vector2(4, 4)
+scale = Vector2(2, 2)
 script = ExtResource("1_3ktyq")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=44524915]
@@ -14,9 +14,25 @@ script = ExtResource("1_3ktyq")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2089172148]
 shape = SubResource("RectangleShape2D_hpqk7")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=364418630]
+[node name="arm" type="ColorRect" parent="." unique_id=701498268]
+offset_left = 31.999998
+offset_top = -1.0
+offset_right = 45.0
+offset_bottom = 22.5
+rotation = 2.284636
+color = Color(0.13177082, 0.73046875, 0.30651045, 1)
+
+[node name="gun" type="ColorRect" parent="." unique_id=1668495754]
+offset_left = 42.0
+offset_top = 1.0
+offset_right = 52.5
+offset_bottom = 30.5
+rotation = 1.5707964
+color = Color(0.15055847, 0.15234375, 0.1487732, 1)
+
+[node name="body" type="ColorRect" parent="." unique_id=364418630]
 offset_left = -18.0
-offset_top = -27.0
+offset_top = -17.75
 offset_right = 17.0
-offset_bottom = 26.0
-color = Color(0.18173617, 1, 0.41796237, 1)
+offset_bottom = 17.75
+color = Color(0.18039216, 1, 0.41960785, 1)
