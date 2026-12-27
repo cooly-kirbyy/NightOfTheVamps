@@ -4,7 +4,7 @@ signal primaryshoot
 var can_shoot = true #whether player can shoot
 const SPEED = 300.0 #player speed
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	look_at(get_global_mouse_position())
 	player_input()
 	move_and_slide()
