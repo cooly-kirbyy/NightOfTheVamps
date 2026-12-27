@@ -8,10 +8,8 @@
 [node name="Arena" type="Node2D" unique_id=1228927841]
 
 [node name="placeholderbg" type="ColorRect" parent="." unique_id=2106377144]
-offset_left = -68.0
-offset_top = -30.0
-offset_right = 1340.0
-offset_bottom = 763.0
+offset_right = 1280.0
+offset_bottom = 720.0
 color = Color(0.50390625, 0.25373098, 0.054959375, 1)
 
 [node name="Player" parent="." unique_id=687835942 instance=ExtResource("1_svdcn")]
@@ -24,7 +22,7 @@ primbulletscene = ExtResource("3_pii03")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1983100492]
 anchor_mode = 0
-zoom = Vector2(0.25, 0.25)
+zoom = Vector2(0.75, 0.75)
 
 [node name="EnemySpawner" parent="." unique_id=514836826 instance=ExtResource("4_xdvfk")]
 

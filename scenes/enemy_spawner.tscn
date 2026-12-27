@@ -5,55 +5,60 @@
 [node name="EnemySpawner" type="Node2D" unique_id=514836826]
 script = ExtResource("1_ks1gq")
 
-[node name="Rsidemarkers" type="Marker2D" parent="." unique_id=1220750438]
-position = Vector2(1327, 756)
-
-[node name="Marker2D10" type="Marker2D" parent="Rsidemarkers" unique_id=1659329084]
-position = Vector2(-4, -228)
-
-[node name="Marker2D11" type="Marker2D" parent="Rsidemarkers" unique_id=546367123]
-position = Vector2(-9, -480)
-
-[node name="Marker2D12" type="Marker2D" parent="Rsidemarkers" unique_id=90197010]
-position = Vector2(-11, -570)
-
-[node name="Lsidemarkers" type="Marker2D" parent="." unique_id=849715487]
-position = Vector2(-46, 75)
-
-[node name="Marker2D3" type="Marker2D" parent="Lsidemarkers" unique_id=38303441]
-position = Vector2(-1, 356)
-
-[node name="Marker2D4" type="Marker2D" parent="Lsidemarkers" unique_id=91058946]
-position = Vector2(1, 514)
-
-[node name="Dsidemarkers" type="Marker2D" parent="." unique_id=2056704032]
-position = Vector2(321, 752)
-
-[node name="Marker2D6" type="Marker2D" parent="Dsidemarkers" unique_id=2138439013]
-position = Vector2(136, 0)
-
-[node name="Marker2D7" type="Marker2D" parent="Dsidemarkers" unique_id=1383967986]
-position = Vector2(464, 3)
-
-[node name="Marker2D8" type="Marker2D" parent="Dsidemarkers" unique_id=1983367830]
-position = Vector2(863, 10)
-
-[node name="Tsidemarkers" type="Marker2D" parent="." unique_id=952992782]
-position = Vector2(107, -45)
-
-[node name="Marker2D2" type="Marker2D" parent="Tsidemarkers" unique_id=1844749007]
-position = Vector2(1120, -6)
-
-[node name="Marker2D3" type="Marker2D" parent="Tsidemarkers" unique_id=1056530919]
-position = Vector2(130, -1)
-
-[node name="Marker2D4" type="Marker2D" parent="Tsidemarkers" unique_id=870891669]
-position = Vector2(509, 2)
-
-[node name="Marker2D5" type="Marker2D" parent="Tsidemarkers" unique_id=2070046158]
-position = Vector2(869, -6)
-
 [node name="Timer" type="Timer" parent="." unique_id=2045298824]
 autostart = true
+
+[node name="Top" type="Node" parent="." unique_id=1074093494]
+
+[node name="Marker2D6" type="Marker2D" parent="Top" unique_id=952992782]
+position = Vector2(110, -45)
+
+[node name="Marker2D2" type="Marker2D" parent="Top" unique_id=1844749007]
+position = Vector2(1228, -45)
+
+[node name="Marker2D3" type="Marker2D" parent="Top" unique_id=1056530919]
+position = Vector2(237, -45)
+
+[node name="Marker2D4" type="Marker2D" parent="Top" unique_id=870891669]
+position = Vector2(616, -45)
+
+[node name="Marker2D5" type="Marker2D" parent="Top" unique_id=2070046158]
+position = Vector2(976, -45)
+
+[node name="Bottom" type="Node" parent="." unique_id=523142782]
+
+[node name="Marker2D9" type="Marker2D" parent="Bottom" unique_id=2056704032]
+position = Vector2(320, 750)
+
+[node name="Marker2D6" type="Marker2D" parent="Bottom" unique_id=2138439013]
+position = Vector2(457, 750)
+
+[node name="Marker2D7" type="Marker2D" parent="Bottom" unique_id=1383967986]
+position = Vector2(785, 750)
+
+[node name="Marker2D8" type="Marker2D" parent="Bottom" unique_id=1983367830]
+position = Vector2(1184, 750)
+
+[node name="Left" type="Node" parent="." unique_id=1510277475]
+
+[node name="Marker2D5" type="Marker2D" parent="Left" unique_id=849715487]
+position = Vector2(-45, 75)
+
+[node name="Marker2D3" type="Marker2D" parent="Left" unique_id=38303441]
+position = Vector2(-45, 430)
+
+[node name="Marker2D4" type="Marker2D" parent="Left" unique_id=91058946]
+position = Vector2(-45, 590)
+
+[node name="Right" type="Node" parent="." unique_id=42055709]
+
+[node name="Marker2D10" type="Marker2D" parent="Right" unique_id=1659329084]
+position = Vector2(1320, 528)
+
+[node name="Marker2D11" type="Marker2D" parent="Right" unique_id=546367123]
+position = Vector2(1320, 276)
+
+[node name="Marker2D12" type="Marker2D" parent="Right" unique_id=90197010]
+position = Vector2(1320, 158)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
