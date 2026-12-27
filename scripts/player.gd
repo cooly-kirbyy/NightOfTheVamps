@@ -1,7 +1,8 @@
 extends CharacterBody2D
 
-signal primaryshoot
-const SPEED = 300.0
+signal primaryshoot 
+var can_shoot = true #whether player can shoot
+const SPEED = 300.0 #player speed
 
 func _physics_process(delta: float) -> void:
 	look_at(get_global_mouse_position())
@@ -15,6 +16,12 @@ func player_input() -> void:
 	velocity = direction * SPEED
 	
 	# attack input
-	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) and can_shoot:
 		var shot_pos = get_global_mouse_position() - position
 		primaryshoot.emit(position, shot_pos)
+		can_shoot = false
+		$ShotCooldown.start()
+
+#time until shoot again
+func _on_shot_cooldown_timeout() -> void:
+	can_shoot = true

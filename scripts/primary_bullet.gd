@@ -1,13 +1,12 @@
 extends Area2D
 
-var speed : int = 500
-var direction : Vector2
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
+var speed : int = 600 # bullet speed
+var direction : Vector2 # making direction property
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _process(delta):
+	position += speed * direction * delta
+
+# making the bullet dissapear from memory 
+func _on_bullet_dissapear_timeout() -> void:
+	queue_free()

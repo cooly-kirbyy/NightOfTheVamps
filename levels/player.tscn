@@ -36,3 +36,7 @@ offset_top = -17.75
 offset_right = 17.0
 offset_bottom = 17.75
 color = Color(0.18039216, 1, 0.41960785, 1)
+
+[node name="ShotCooldown" type="Timer" parent="." unique_id=1752055715]
+
+[connection signal="timeout" from="ShotCooldown" to="." method="_on_shot_cooldown_timeout"]
