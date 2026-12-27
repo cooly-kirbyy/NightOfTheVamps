@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://nd3r4j4v6m8g"]
+
+[ext_resource type="PackedScene" uid="uid://84ra8fa7p7y8" path="res://scenes/player.tscn" id="1_svdcn"]
+[ext_resource type="Script" uid="uid://bpxis3xw5v848" path="res://scripts/bullet_manager.gd" id="2_gko6y"]
+[ext_resource type="PackedScene" uid="uid://dl47e3mgyghyw" path="res://scenes/primary_bullet.tscn" id="3_pii03"]
+
+[node name="Arena" type="Node2D" unique_id=1228927841]
+
+[node name="placeholderbg" type="ColorRect" parent="." unique_id=2106377144]
+offset_left = -68.0
+offset_top = -30.0
+offset_right = 1340.0
+offset_bottom = 763.0
+color = Color(0.50390625, 0.25373098, 0.054959375, 1)
+
+[node name="Player" parent="." unique_id=687835942 instance=ExtResource("1_svdcn")]
+position = Vector2(597, 342)
+rotation = -1.5707964
+
+[node name="BulletManager" type="Node2D" parent="." unique_id=525838449]
+script = ExtResource("2_gko6y")
+primbulletscene = ExtResource("3_pii03")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1983100492]
+position = Vector2(640, 358)
+
+[connection signal="primaryshoot" from="Player" to="BulletManager" method="_on_player_primaryshoot"]

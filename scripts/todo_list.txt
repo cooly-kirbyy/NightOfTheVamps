@@ -1,9 +1,10 @@
-- Add bullets that shoot from players location and direction
-	revist area2D collision options, think thats important
-- Add enemies that move towards the player 
-	make enemies die when hit with a bullet 
-- Add health and stamina (used for a run or dodge feature)
-- Add score counter or combo counter? 
-- Add rounds where enemies spawn and then rest
-- Add restart button 
-- Add player sprite and background tiles 
+- Add bullets that shoot from players location and direction (X)
+	revist area2D collision options, think thats important ()
+- Add enemies that move towards the player ()
+	make enemies die when hit with a bullet ()
+- Add health and stamina (used for a run or dodge feature) ()
+- Add score counter or combo counter? ()
+- Add rounds where enemies spawn and then rest ()
+- Add restart button ()
+- Add player sprite and background tiles ()
+- make different like levels or floors ()

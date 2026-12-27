@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://ciu4eq2leaqi4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rf324"]
+size = Vector2(35, 40)
+
+[node name="Enemy (Vampire)" type="CharacterBody2D" unique_id=924461923]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1967594234]
+position = Vector2(-0.5, -2)
+shape = SubResource("RectangleShape2D_rf324")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2138760003]
+
+[node name="body" type="ColorRect" parent="." unique_id=2096666622]
+offset_left = -18.0
+offset_top = -17.0
+offset_right = 17.0
+offset_bottom = 18.0
+color = Color(0.0234375, 0.010797883, 0.00727021, 1)
+
+[node name="cape" type="ColorRect" parent="." unique_id=586169223]
+offset_left = 15.0
+offset_top = -18.0
+offset_right = 22.0
+offset_bottom = 4.0
+color = Color(0.9647059, 0.03137255, 0.05882353, 1)
+
+[node name="ColorRect" type="ColorRect" parent="cape" unique_id=830326915]
+layout_mode = 0
+offset_left = -38.0
+offset_right = -31.0
+offset_bottom = 22.0
+color = Color(0.9647059, 0.03137255, 0.05882353, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="cape" unique_id=805885296]
+layout_mode = 0
+offset_left = -36.0
+offset_top = -4.0
+offset_right = 4.0
+offset_bottom = 2.0
+color = Color(0.9647059, 0.03137255, 0.05882353, 1)
+
+[node name="skin" type="ColorRect" parent="." unique_id=1219541418]
+offset_left = -18.0
+offset_top = 11.0
+offset_right = 17.0
+offset_bottom = 18.0
+color = Color(0.5529412, 0.5529412, 0.5529412, 1)
+
+[node name="ColorRect" type="ColorRect" parent="skin" unique_id=103547166]
+layout_mode = 0
+offset_left = 23.0
+offset_top = -5.0
+offset_right = 35.0
+offset_bottom = 7.0
+color = Color(0.5529412, 0.5529412, 0.5529412, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="skin" unique_id=1977011900]
+layout_mode = 0
+offset_top = -5.0
+offset_right = 12.0
+offset_bottom = 7.0
+color = Color(0.5529412, 0.5529412, 0.5529412, 1)
