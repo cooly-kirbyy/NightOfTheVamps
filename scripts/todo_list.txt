@@ -1,5 +1,5 @@
 - Add bullets that shoot from players location and direction (X)
-	revist area2D collision options, think thats important ()
+	make sure i put walls n obstacles on collision layer 1 ()
 - Add enemies that move towards the player (X)
 	[in the middle of making them enter the arena, but may need to change if i
 		plan on making the camera follow the player or switch levels, 

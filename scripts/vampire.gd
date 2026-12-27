@@ -4,12 +4,14 @@ extends CharacterBody2D
 
 signal playerIsHit
 
+var alive : bool
 var inArena : bool
 var speed = 100
 var direction : Vector2 # saying it has 2 coordinates
 var spawn_side : String = ""
 
 func _ready():
+	alive = true
 	#how much x and y away I am from the center, so the difference 
 	var screen_area = get_viewport_rect() 
 	var distance = screen_area.get_center() - position
@@ -32,13 +34,20 @@ func _ready():
 
 
 func _physics_process(_delta):
-	if inArena:
-		direction = (player.position - position)
-	direction = direction.normalized()
-	velocity = direction * speed 
-	move_and_slide()
+	if alive:
+		if inArena:
+			direction = (player.position - position)
+		direction = direction.normalized()
+		velocity = direction * speed 
+		move_and_slide()
+	else: 
+		pass
+		
+func dead():
+	alive = false
+	$Area2D/CollisionShape2D.set_deferred("disabled", true)
+	queue_free()
 	
-
 func _on_enter_timer_timeout() -> void:
 	inArena = true
 
