@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dl47e3mgyghyw"]
+
+[node name="PrimaryBullet" type="Area2D" unique_id=1581957671]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=940994557]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=609398631]
+offset_right = 11.0
+offset_bottom = 14.0

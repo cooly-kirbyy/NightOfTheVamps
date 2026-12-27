@@ -1,0 +1,8 @@
+- Add bullets that shoot from players location and direction
+- Add enemies that move towards the player 
+	make enemies die when hit with a bullet 
+- Add health and stamina (used for a run or dodge feature)
+- Add score counter or combo counter? 
+- Add rounds where enemies spawn and then rest
+- Add restart button 
+- Add player sprite and background tiles 
