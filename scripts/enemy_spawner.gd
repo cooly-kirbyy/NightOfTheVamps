@@ -16,4 +16,5 @@ func _on_timer_timeout() -> void:
 	#vampire creation
 	var vampire = vampire_scene.instantiate()
 	vampire.position = spawnpoint.position
+	vampire.spawn_side = side_chosen.name
 	arenamain.add_child(vampire)
