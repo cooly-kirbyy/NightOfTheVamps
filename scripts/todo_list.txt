@@ -1,4 +1,5 @@
 - Add bullets that shoot from players location and direction
+	revist area2D collision options, think thats important
 - Add enemies that move towards the player 
 	make enemies die when hit with a bullet 
 - Add health and stamina (used for a run or dodge feature)
