@@ -4,6 +4,7 @@
 size = Vector2(35, 40)
 
 [node name="Enemy (Vampire)" type="CharacterBody2D" unique_id=924461923]
+scale = Vector2(2, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1967594234]
 position = Vector2(-0.5, -2)

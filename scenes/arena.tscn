@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://84ra8fa7p7y8" path="res://scenes/player.tscn" id="1_svdcn"]
 [ext_resource type="Script" uid="uid://bpxis3xw5v848" path="res://scripts/bullet_manager.gd" id="2_gko6y"]
 [ext_resource type="PackedScene" uid="uid://dl47e3mgyghyw" path="res://scenes/primary_bullet.tscn" id="3_pii03"]
+[ext_resource type="PackedScene" uid="uid://b34txd4phln1o" path="res://scenes/enemy_spawner.tscn" id="4_xdvfk"]
 
 [node name="Arena" type="Node2D" unique_id=1228927841]
 
@@ -23,5 +24,8 @@ primbulletscene = ExtResource("3_pii03")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1983100492]
 position = Vector2(640, 358)
+zoom = Vector2(0.75, 0.75)
+
+[node name="EnemySpawner" parent="." unique_id=514836826 instance=ExtResource("4_xdvfk")]
 
 [connection signal="primaryshoot" from="Player" to="BulletManager" method="_on_player_primaryshoot"]
