@@ -23,8 +23,8 @@ script = ExtResource("2_gko6y")
 primbulletscene = ExtResource("3_pii03")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1983100492]
-position = Vector2(640, 358)
-zoom = Vector2(0.75, 0.75)
+anchor_mode = 0
+zoom = Vector2(0.25, 0.25)
 
 [node name="EnemySpawner" parent="." unique_id=514836826 instance=ExtResource("4_xdvfk")]
 

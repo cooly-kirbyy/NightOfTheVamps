@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://ciu4eq2leaqi4"]
 
+[ext_resource type="Script" uid="uid://dinyb7pu53vk0" path="res://scripts/enemy_(vampire).gd" id="1_7opwt"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rf324"]
 size = Vector2(35, 40)
 
 [node name="Enemy (Vampire)" type="CharacterBody2D" unique_id=924461923]
 scale = Vector2(2, 2)
+script = ExtResource("1_7opwt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1967594234]
 position = Vector2(-0.5, -2)
