@@ -1,6 +1,8 @@
 # SurvivalShooter
 Night Of The Vamps is a top-down shooter game, being my first game ever made in Godot! It is currently in development, but I decided to upload my progress and will be uploading new updates quite often! The scope isn't huge, being one of my first games, but I still love shooters and wanted to try my hand at making one. 
 
+![proof of the game running](running-proof.png)
+
 ### Controls 
 The controls are extremely simple at the moment:
 
