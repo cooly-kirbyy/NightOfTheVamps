@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://nd3r4j4v6m8g"]
 
-[ext_resource type="PackedScene" uid="uid://84ra8fa7p7y8" path="res://levels/player.tscn" id="1_svdcn"]
+[ext_resource type="PackedScene" uid="uid://84ra8fa7p7y8" path="res://scenes/player.tscn" id="1_svdcn"]
 [ext_resource type="Script" uid="uid://bpxis3xw5v848" path="res://scripts/bullet_manager.gd" id="2_gko6y"]
-[ext_resource type="PackedScene" uid="uid://dl47e3mgyghyw" path="res://levels/primary_bullet.tscn" id="3_pii03"]
+[ext_resource type="PackedScene" uid="uid://dl47e3mgyghyw" path="res://scenes/primary_bullet.tscn" id="3_pii03"]
 
 [node name="Arena" type="Node2D" unique_id=1228927841]
 
